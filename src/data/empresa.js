@@ -36,25 +36,25 @@ export const empresa = {
   },
   equipe: [
     {
-      nome: "William Erics",
+      nome: "William Eric",
       cargo: "CEO e Diretor Gráfico e UI/UX.",
       foto: "/images/William.jpg",
       alt: "Foto de William Eric",
-      descricao: "Responsável por criar e coordenar projetos gráficos, desenvolver identidades visuais e planejar interfaces digitais, garantindo uma boa experiência para os usuários (UI/UX)."
+      descricao: "Responsável por criar e coordenar projetos gráficos, planejar interfaces digitais(UI/UX)."
     },
     {
       nome: "Anna Christine",
       cargo: "Analista de Suporte de TI",
       foto: "/images/Anna.jpg",
       alt: "Foto de Anna Christine",
-      descricao: "Responsável por solucionar problemas técnicos e garantir o funcionamento dos equipamentos e sistemas de TI."
+      descricao: "Responsável por solucionar e garantir o funcionamento dos equipamentos e sistemas de TI."
     },
     {
       nome: "Alfredo Martins",
       cargo: "Analista de Sistema",
       foto: "/images/Alfredo.jpg",
       alt: "Foto de Alfredo Martins",
-      descricao: "responsável por analisar, desenvolver, implementar e aprimorar sistemas tecnológicos, buscando solucionar problemas e atender às necessidades de empresas e usuários."
+      descricao: "responsável por analisar, desenvolver, implementar e aprimorar sistemas tecnológicos."
     }
   ]
 };
