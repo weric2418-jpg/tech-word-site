@@ -55,6 +55,13 @@ export const empresa = {
       foto: "/images/Alfredo.jpg",
       alt: "Foto de Alfredo Martins",
       descricao: "responsável por analisar, desenvolver, implementar e aprimorar sistemas tecnológicos."
+    },
+    {
+      nome: "Iasmim Carvalho",
+      cargo: "Analista de UX/UI Design",
+      foto: "/images/Iasmim.jpg",
+      alt: "Foto de Iasmim Carvalho",
+      descricao: "Melhorar a experiência dos usuários e Trabalhar na identidade visual dos sistemas."
     }
   ]
 };
