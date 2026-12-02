@@ -8,6 +8,13 @@ import { empresa } from '../data/empresa.js';
 	titulo="Início" 
 	descricao={`Bem-vindo à ${empresa.nome}. ${empresa.slogan}`}
 >
+	<section class="fachada">
+		<img
+			src="/images/fachada.png"
+			alt="Fachada da Tech World"
+			class="fachada-img"
+		/>
+	</section>
 	<section class="hero">
 		<div class="container">
 			<h1>{empresa.slogan}</h1>
@@ -27,6 +34,21 @@ import { empresa } from '../data/empresa.js';
 </LayoutBase>
 
 <style>
+	.fachada {
+		padding: 1.5rem 1rem;
+	}
+
+	.fachada-img {
+		width: 100%;
+		max-width: 1100px;
+		height: auto;
+		display: block;
+		margin: 0 auto;
+		border-radius: var(--borda-raio);
+		border: 1px solid var(--cor-borda);
+		box-shadow: var(--sombra-cartao-hover);
+	}
+
 	.hero {
 		background: var(--degrade-hero);
 		color: var(--cor-texto-invertido);
