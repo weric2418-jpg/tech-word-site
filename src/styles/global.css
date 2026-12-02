@@ -1,16 +1,22 @@
+
 /* src/styles/global.css */
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #0d1520; /* Quase preto */
-  --cor-secundaria: #0058ec; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #008ff7; /* Azul claro do degradê (decorativo) */
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
-  --cor-texto: #334155;
-  --cor-texto-secundario: #64748b;
+  --cor-primaria: #07101f; /* Azul-marinho quase preto */
+  --cor-secundaria: #1f7bff; /* Azul da logo (links e botões) */
+  --cor-destaque: #00c2ff; /* Ciano do brilho da logo (decorativo) */
+  --cor-botao-hover: #0058ec; /* Azul escuro do degradê da logo */
+  --cor-fundo: #07101f;
+  --cor-fundo-alt: #0b1730;
+  --cor-cartao: #0f1d3a;
+  --cor-titulo: #ffffff;
+  --cor-texto: #d6e4f5;
+  --cor-texto-secundario: #9db3d1;
   --cor-texto-invertido: #ffffff;
-  --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #e2e8f0;
+  --cor-texto-invertido-suave: #d6e4f5;
+  --cor-borda: #1c3263;
+  
+
   
   /* Variável para o Hero */
   --cor-hero-fim: #00224d;
@@ -29,8 +35,8 @@
 
   /* Variáveis Estruturais */
   --borda-raio: 8px;
-  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+  --sombra-cartao-hover: 0 10px 25px -5px rgba(0, 141, 250, 0.45);
   --espacamento-secao: 4rem;
 }
 
@@ -56,7 +62,7 @@ main {
 }
 
 h1, h2, h3 {
-  color: var(--cor-primaria);
+  color: var(--cor-titulo);
   line-height: 1.2;
   margin-bottom: 1rem;
 }
@@ -90,6 +96,48 @@ a:hover {
   background-color: var(--cor-fundo-alt);
 }
 
+/* Cartões dos Membros */
+.card-membro {
+  background: var(--cartao-fundo);
+  border: 1px solid var(--cartao-borda);
+  border-radius: 14px;
+  box-shadow: var(--cartao-sombra);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.card-membro:hover {
+  border-color: var(--cartao-borda-hover);
+  box-shadow: var(--cartao-sombra-hover);
+  transform: translateY(-5px);
+}
+
+.card-membro h2,
+.card-membro h3 {
+  color: #FFFFFF;
+}
+
+.card-membro p {
+  color: #E0F2FE;
+}
+
+.card-membro img {
+  border: 3px solid #E5F1FF;
+  border-radius: 12px;
+}
+
+.card-membro .btn {
+  background: var(--degrade-marca);
+  color: var(--cor-texto-invertido);
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.card-membro .btn:hover {
+  background: var(--degrade-hero);
+  box-shadow: var(--sombra-cartao-hover);
+}
+
 .btn {
   display: inline-block;
   background-color: var(--cor-secundaria);
@@ -102,6 +150,6 @@ a:hover {
 }
 
 .btn:hover {
-  background-color: var(--cor-primaria);
+  background-color: var(--cor-botao-hover);
   text-decoration: none;
 }
