@@ -15,3 +15,4 @@ aos nossos clientes.
 - **William Eric** — Designer Gráfico e UI/UX
 - **Anna christine** — Analista de Suporte de TI
 - **Alfredo Martins** —Analista de Sistemas
+- **Iasmim Carvalho** —Analista de UX/UI Design
