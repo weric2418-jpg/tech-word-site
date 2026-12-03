@@ -3,9 +3,9 @@
 :root {
   /* Paleta de Cores baseada no Logo */
   --cor-primaria: #07101f; /* Azul-marinho quase preto */
-  --cor-secundaria: #1f7bff; /* Azul da logo (links e botões) */
+  --cor-secundaria: #520892; /* Azul da logo (links e botões) */
   --cor-destaque: #00c2ff; /* Ciano do brilho da logo (decorativo) */
-  --cor-botao-hover: #0058ec; /* Azul escuro do degradê da logo */
+  --cor-botao-hover: #520c7b; /* Azul escuro do degradê da logo */
   --cor-fundo: #07101f;
   --cor-fundo-alt: #0b1730;
   --cor-cartao: #0f1d3a;

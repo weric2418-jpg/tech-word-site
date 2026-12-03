@@ -22,7 +22,7 @@ export const empresa = {
     }
   ],
   publicoAlvo:
-    "empresas, profissionais, estudantes do ensino superior e consumidores que buscam inovação, praticidade e preços acessíveis.",
+    "Empresas, profissionais, estudantes do ensino superior e consumidores que buscam inovação, praticidade e preços acessíveis.",
   contato: {
     email: "atendimento@techworld.com.br ",
     telefone: "(11) 98765-4321",
@@ -30,7 +30,7 @@ export const empresa = {
       logradouro: "Av. das Nações Unidas, 12901",
       complemento: " 14º andar, Bloco A - Vila Olímpia",
       bairro: "Centro",
-      cidadeEstado: "São Paulo, SP.",
+      cidadeEstado: "São Paulo, SP",
       cep: "04578-000"
     }
   },
@@ -54,7 +54,7 @@ export const empresa = {
       cargo: "Analista de Sistema",
       foto: "/images/Alfredo.jpg",
       alt: "Foto de Alfredo Martins",
-      descricao: "responsável por analisar, desenvolver, implementar e aprimorar sistemas tecnológicos."
+      descricao: "Responsável por analisar, desenvolver, implementar e aprimorar sistemas tecnológicos."
     },
     {
       nome: "Iasmim Carvalho",
